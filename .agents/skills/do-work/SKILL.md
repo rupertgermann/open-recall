@@ -22,7 +22,7 @@ gh issue list -R rupertgermann/open-recall --label ready-for-agent --state open
 - Read the parent PRD for context, but scope the work to the slice only.
 - PRDs intentionally avoid file paths and code snippets — locate the real code yourself; don't assume the issue text matches current file layout.
 
-Read `CONTEXT.md` (project glossary). Use its domain language — Document, Chunk, Entity, Entity Key, Derived Document Data, Document Persistence, etc. — in code, tests, and commit messages. Respect its "Avoid" terms.
+Read `GLOSSARY.md` (project glossary). Use its domain language — Document, Chunk, Entity, Entity Key, Derived Document Data, Document Persistence, etc. — in code, tests, and commit messages. Respect its "Avoid" terms.
 
 Explore the codebase to understand the relevant files, patterns, and conventions. If the task is ambiguous, ask the user to clarify scope before proceeding.
 
