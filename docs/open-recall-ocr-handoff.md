@@ -47,7 +47,7 @@ The next agent should treat the placeholder patch as a fallback, not the final f
 - Existing Drive/PDF tests: `tests/drive.test.ts`
 - Drive ingestion service tests: `tests/drive-ingestion-service.test.ts`
 
-Project language from `CONTEXT.md`: use “Document”, “Drive File”, “Folder Import”, “Derived Document Data”, and “Source Refresh”. Avoid calling Folder Import a sync.
+Project language from `GLOSSARY.md`: use “Document”, “Drive File”, “Folder Import”, “Derived Document Data”, and “Source Refresh”. Avoid calling Folder Import a sync.
 
 ## Suggested Technical Direction
 
